@@ -16,6 +16,6 @@ Weekly logs:
 * 8 May - 14 May: Implemented the EmailSender class.
 * 15 May - 21 May: Detailed design report and ProductPage and HomePage classes. Programming assignment 6.
 * 22 May - 28 May: Updated my JPanel classes.
-* 29 May - 4 June: Finalizing the project.
+
 
 
